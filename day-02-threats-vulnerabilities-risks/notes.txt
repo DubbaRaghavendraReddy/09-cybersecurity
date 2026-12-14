@@ -1,0 +1,28 @@
+Cyber: your own example of a vulnerability, a threat and a risk, in a setting you know (phone, WhatsApp, college Wi-Fi, a bank app). Then answer: if the vulnerability were fixed, which of the three would drop, and which would stay?
+
+
+
+Cybersecurity: Vulnerability, Threat and Risk
+Let's use an example you probably know: WhatsApp.
+Imagine:
+
+You use WhatsApp on your phone, but you haven't enabled two-step verification.
+Concept	Example
+Vulnerability	Two-step verification is not enabled.
+Threat	An attacker attempts to take over your WhatsApp account.
+Risk	The attacker could access your account and impersonate you or misuse your account.
+
+What happens if the vulnerability is fixed?
+Suppose you enable two-step verification.
+- Vulnerability: Reduced or fixed.
+- Threat: Stays. Attackers still exist and may attempt attacks.
+- Risk: Reduced because your account has an additional layer of protection.
+Remember this important difference
+Vulnerability
+Weakness in a system.
+
+Threat
+Something that could exploit the weakness.
+
+Risk
+Potential harm or loss.
